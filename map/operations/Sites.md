@@ -12,6 +12,7 @@ Accessor: `client.Sites` · Source: `src/AmazonCloudWan/Api/Sites.cs` · 4 opera
 - **Signature**: `CreateSite(CreateSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `CreateSiteResponse`
+- **Result**: `Task<ApiResult<CreateSiteResponse, CreateSiteError>> CreateSiteAsResult(CreateSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSiteError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.Sites` · Source: `src/AmazonCloudWan/Api/Sites.cs` · 4 opera
 - **Signature**: `DeleteSite(DeleteSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `SiteId`
 - **Returns**: `DeleteSiteResponse`
+- **Result**: `Task<ApiResult<DeleteSiteResponse, DeleteSiteError>> DeleteSiteAsResult(DeleteSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteSiteError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.Sites` · Source: `src/AmazonCloudWan/Api/Sites.cs` · 4 opera
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `siteIds` ← `SiteIds`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetSitesResponse`
+- **Result**: `Task<ApiResult<GetSitesResponse, GetSitesError>> GetSitesAsResult(GetSitesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSitesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -77,6 +80,7 @@ Accessor: `client.Sites` · Source: `src/AmazonCloudWan/Api/Sites.cs` · 4 opera
 - **Signature**: `UpdateSite(UpdateSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `SiteId`
 - **Returns**: `UpdateSiteResponse`
+- **Result**: `Task<ApiResult<UpdateSiteResponse, UpdateSiteError>> UpdateSiteAsResult(UpdateSiteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateSiteError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

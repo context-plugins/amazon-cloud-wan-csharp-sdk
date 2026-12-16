@@ -12,6 +12,7 @@ Accessor: `client.TransitGatewayConnectPeerAssociations` · Source: `src/AmazonC
 - **Signature**: `AssociateTransitGatewayConnectPeer(AssociateTransitGatewayConnectPeerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `AssociateTransitGatewayConnectPeerResponse`
+- **Result**: `Task<ApiResult<AssociateTransitGatewayConnectPeerResponse, AssociateTransitGatewayConnectPeerError>> AssociateTransitGatewayConnectPeerAsResult(AssociateTransitGatewayConnectPeerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateTransitGatewayConnectPeerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.TransitGatewayConnectPeerAssociations` · Source: `src/AmazonC
 - **Signature**: `DisassociateTransitGatewayConnectPeer(DisassociateTransitGatewayConnectPeerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `TransitGatewayConnectPeerArn`
 - **Returns**: `DisassociateTransitGatewayConnectPeerResponse`
+- **Result**: `Task<ApiResult<DisassociateTransitGatewayConnectPeerResponse, DisassociateTransitGatewayConnectPeerError>> DisassociateTransitGatewayConnectPeerAsResult(DisassociateTransitGatewayConnectPeerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DisassociateTransitGatewayConnectPeerError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.TransitGatewayConnectPeerAssociations` · Source: `src/AmazonC
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `transitGatewayConnectPeerArns` ← `TransitGatewayConnectPeerArns`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetTransitGatewayConnectPeerAssociationsResponse`
+- **Result**: `Task<ApiResult<GetTransitGatewayConnectPeerAssociationsResponse, GetTransitGatewayConnectPeerAssociationsError>> GetTransitGatewayConnectPeerAssociationsAsResult(GetTransitGatewayConnectPeerAssociationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetTransitGatewayConnectPeerAssociationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

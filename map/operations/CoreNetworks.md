@@ -11,6 +11,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateCoreNetwork(CreateCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateCoreNetworkResponse`
+- **Result**: `Task<ApiResult<CreateCoreNetworkResponse, CreateCoreNetworkError>> CreateCoreNetworkAsResult(CreateCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateCoreNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCoreNetworkPolicyException([NotNullWhen(true)] out CoreNetworkPolicyException? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Signature**: `DeleteCoreNetwork(DeleteCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`
 - **Returns**: `DeleteCoreNetworkResponse`
+- **Result**: `Task<ApiResult<DeleteCoreNetworkResponse, DeleteCoreNetworkError>> DeleteCoreNetworkAsResult(DeleteCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCoreNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -54,6 +56,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Signature**: `DeleteCoreNetworkPrefixListAssociation(DeleteCoreNetworkPrefixListAssociationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`, `PrefixListArn`
 - **Returns**: `DeleteCoreNetworkPrefixListAssociationResponse`
+- **Result**: `Task<ApiResult<DeleteCoreNetworkPrefixListAssociationResponse, DeleteCoreNetworkPrefixListAssociationError>> DeleteCoreNetworkPrefixListAssociationAsResult(DeleteCoreNetworkPrefixListAssociationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCoreNetworkPrefixListAssociationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -76,6 +79,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Signature**: `GetCoreNetwork(GetCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`
 - **Returns**: `GetCoreNetworkResponse`
+- **Result**: `Task<ApiResult<GetCoreNetworkResponse, GetCoreNetworkError>> GetCoreNetworkAsResult(GetCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCoreNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -96,6 +100,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Signature**: `ListCoreNetworks(ListCoreNetworksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListCoreNetworksResponse`
+- **Result**: `Task<ApiResult<ListCoreNetworksResponse, ListCoreNetworksError>> ListCoreNetworksAsResult(ListCoreNetworksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCoreNetworksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -115,6 +120,7 @@ Accessor: `client.CoreNetworks` · Source: `src/AmazonCloudWan/Api/CoreNetworks.
 - **Signature**: `UpdateCoreNetwork(UpdateCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`
 - **Returns**: `UpdateCoreNetworkResponse`
+- **Result**: `Task<ApiResult<UpdateCoreNetworkResponse, UpdateCoreNetworkError>> UpdateCoreNetworkAsResult(UpdateCoreNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateCoreNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

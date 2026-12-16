@@ -11,6 +11,7 @@ Accessor: `client.GlobalNetworks` · Source: `src/AmazonCloudWan/Api/GlobalNetwo
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateGlobalNetwork(CreateGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateGlobalNetworkResponse`
+- **Result**: `Task<ApiResult<CreateGlobalNetworkResponse, CreateGlobalNetworkError>> CreateGlobalNetworkAsResult(CreateGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateGlobalNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.GlobalNetworks` · Source: `src/AmazonCloudWan/Api/GlobalNetwo
 - **Signature**: `DeleteGlobalNetwork(DeleteGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `DeleteGlobalNetworkResponse`
+- **Result**: `Task<ApiResult<DeleteGlobalNetworkResponse, DeleteGlobalNetworkError>> DeleteGlobalNetworkAsResult(DeleteGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteGlobalNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -54,6 +56,7 @@ Accessor: `client.GlobalNetworks` · Source: `src/AmazonCloudWan/Api/GlobalNetwo
 - **Signature**: `DescribeGlobalNetworks(DescribeGlobalNetworksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `globalNetworkIds` ← `GlobalNetworkIds`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `DescribeGlobalNetworksResponse`
+- **Result**: `Task<ApiResult<DescribeGlobalNetworksResponse, DescribeGlobalNetworksError>> DescribeGlobalNetworksAsResult(DescribeGlobalNetworksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DescribeGlobalNetworksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -74,6 +77,7 @@ Accessor: `client.GlobalNetworks` · Source: `src/AmazonCloudWan/Api/GlobalNetwo
 - **Signature**: `UpdateGlobalNetwork(UpdateGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `UpdateGlobalNetworkResponse`
+- **Result**: `Task<ApiResult<UpdateGlobalNetworkResponse, UpdateGlobalNetworkError>> UpdateGlobalNetworkAsResult(UpdateGlobalNetworkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateGlobalNetworkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -12,6 +12,7 @@ Accessor: `client.Links` · Source: `src/AmazonCloudWan/Api/Links.cs` · 4 opera
 - **Signature**: `CreateLink(CreateLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `CreateLinkResponse`
+- **Result**: `Task<ApiResult<CreateLinkResponse, CreateLinkError>> CreateLinkAsResult(CreateLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateLinkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.Links` · Source: `src/AmazonCloudWan/Api/Links.cs` · 4 opera
 - **Signature**: `DeleteLink(DeleteLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `LinkId`
 - **Returns**: `DeleteLinkResponse`
+- **Result**: `Task<ApiResult<DeleteLinkResponse, DeleteLinkError>> DeleteLinkAsResult(DeleteLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteLinkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.Links` · Source: `src/AmazonCloudWan/Api/Links.cs` · 4 opera
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `linkIds` ← `LinkIds`, `siteId` ← `SiteId`, `type` ← `Type`, `provider` ← `Provider`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetLinksResponse`
+- **Result**: `Task<ApiResult<GetLinksResponse, GetLinksError>> GetLinksAsResult(GetLinksRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetLinksError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -77,6 +80,7 @@ Accessor: `client.Links` · Source: `src/AmazonCloudWan/Api/Links.cs` · 4 opera
 - **Signature**: `UpdateLink(UpdateLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `LinkId`
 - **Returns**: `UpdateLinkResponse`
+- **Result**: `Task<ApiResult<UpdateLinkResponse, UpdateLinkError>> UpdateLinkAsResult(UpdateLinkRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateLinkError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -12,6 +12,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `AcceptAttachment(AcceptAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `AcceptAttachmentResponse`
+- **Result**: `Task<ApiResult<AcceptAttachmentResponse, AcceptAttachmentError>> AcceptAttachmentAsResult(AcceptAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AcceptAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -32,6 +33,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateConnectAttachment(CreateConnectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateConnectAttachmentResponse`
+- **Result**: `Task<ApiResult<CreateConnectAttachmentResponse, CreateConnectAttachmentError>> CreateConnectAttachmentAsResult(CreateConnectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateConnectAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -53,6 +55,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateCoreNetworkPrefixListAssociation(CreateCoreNetworkPrefixListAssociationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateCoreNetworkPrefixListAssociationResponse`
+- **Result**: `Task<ApiResult<CreateCoreNetworkPrefixListAssociationResponse, CreateCoreNetworkPrefixListAssociationError>> CreateCoreNetworkPrefixListAssociationAsResult(CreateCoreNetworkPrefixListAssociationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateCoreNetworkPrefixListAssociationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -75,6 +78,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateSiteToSiteVpnAttachment(CreateSiteToSiteVpnAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateSiteToSiteVpnAttachmentResponse`
+- **Result**: `Task<ApiResult<CreateSiteToSiteVpnAttachmentResponse, CreateSiteToSiteVpnAttachmentError>> CreateSiteToSiteVpnAttachmentAsResult(CreateSiteToSiteVpnAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateSiteToSiteVpnAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -96,6 +100,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateTransitGatewayPeering(CreateTransitGatewayPeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateTransitGatewayPeeringResponse`
+- **Result**: `Task<ApiResult<CreateTransitGatewayPeeringResponse, CreateTransitGatewayPeeringError>> CreateTransitGatewayPeeringAsResult(CreateTransitGatewayPeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateTransitGatewayPeeringError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -117,6 +122,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateTransitGatewayRouteTableAttachment(CreateTransitGatewayRouteTableAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateTransitGatewayRouteTableAttachmentResponse`
+- **Result**: `Task<ApiResult<CreateTransitGatewayRouteTableAttachmentResponse, CreateTransitGatewayRouteTableAttachmentError>> CreateTransitGatewayRouteTableAttachmentAsResult(CreateTransitGatewayRouteTableAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateTransitGatewayRouteTableAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -139,6 +145,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `DeleteAttachment(DeleteAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `DeleteAttachmentResponse`
+- **Result**: `Task<ApiResult<DeleteAttachmentResponse, DeleteAttachmentError>> DeleteAttachmentAsResult(DeleteAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -160,6 +167,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `DeleteCoreNetworkPolicyVersion(DeleteCoreNetworkPolicyVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`, `PolicyVersionId`
 - **Returns**: `DeleteCoreNetworkPolicyVersionResponse`
+- **Result**: `Task<ApiResult<DeleteCoreNetworkPolicyVersionResponse, DeleteCoreNetworkPolicyVersionError>> DeleteCoreNetworkPolicyVersionAsResult(DeleteCoreNetworkPolicyVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeleteCoreNetworkPolicyVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -181,6 +189,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `DeletePeering(DeletePeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PeeringId`
 - **Returns**: `DeletePeeringResponse`
+- **Result**: `Task<ApiResult<DeletePeeringResponse, DeletePeeringError>> DeletePeeringAsResult(DeletePeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DeletePeeringError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -202,6 +211,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `ExecuteCoreNetworkChangeSet(ExecuteCoreNetworkChangeSetRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`, `PolicyVersionId`
 - **Returns**: `IReadOnlyDictionary<string, JsonElement>`
+- **Result**: `Task<ApiResult<IReadOnlyDictionary<string, JsonElement>, ExecuteCoreNetworkChangeSetError>> ExecuteCoreNetworkChangeSetAsResult(ExecuteCoreNetworkChangeSetRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ExecuteCoreNetworkChangeSetError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -222,6 +232,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetConnectAttachment(GetConnectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `GetConnectAttachmentResponse`
+- **Result**: `Task<ApiResult<GetConnectAttachmentResponse, GetConnectAttachmentError>> GetConnectAttachmentAsResult(GetConnectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetConnectAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -243,6 +254,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`, `PolicyVersionId`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetCoreNetworkChangeEventsResponse`
+- **Result**: `Task<ApiResult<GetCoreNetworkChangeEventsResponse, GetCoreNetworkChangeEventsError>> GetCoreNetworkChangeEventsAsResult(GetCoreNetworkChangeEventsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCoreNetworkChangeEventsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -264,6 +276,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`, `PolicyVersionId`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetCoreNetworkChangeSetResponse`
+- **Result**: `Task<ApiResult<GetCoreNetworkChangeSetResponse, GetCoreNetworkChangeSetError>> GetCoreNetworkChangeSetAsResult(GetCoreNetworkChangeSetRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCoreNetworkChangeSetError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -285,6 +298,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`
 - **Query params (wire ← C#)**: `policyVersionId` ← `PolicyVersionId`, `alias` ← `Alias`
 - **Returns**: `GetCoreNetworkPolicyResponse`
+- **Result**: `Task<ApiResult<GetCoreNetworkPolicyResponse, GetCoreNetworkPolicyError>> GetCoreNetworkPolicyAsResult(GetCoreNetworkPolicyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCoreNetworkPolicyError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -307,6 +321,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `resourceType` ← `ResourceType`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetNetworkResourceCountsResponse`
+- **Result**: `Task<ApiResult<GetNetworkResourceCountsResponse, GetNetworkResourceCountsError>> GetNetworkResourceCountsAsResult(GetNetworkResourceCountsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetNetworkResourceCountsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -327,6 +342,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `coreNetworkId` ← `CoreNetworkId`, `registeredGatewayArn` ← `RegisteredGatewayArn`, `awsRegion` ← `AwsRegion`, `accountId` ← `AccountId`, `resourceType` ← `ResourceType`, `resourceArn` ← `ResourceArn`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetNetworkResourceRelationshipsResponse`
+- **Result**: `Task<ApiResult<GetNetworkResourceRelationshipsResponse, GetNetworkResourceRelationshipsError>> GetNetworkResourceRelationshipsAsResult(GetNetworkResourceRelationshipsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetNetworkResourceRelationshipsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -348,6 +364,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `coreNetworkId` ← `CoreNetworkId`, `registeredGatewayArn` ← `RegisteredGatewayArn`, `awsRegion` ← `AwsRegion`, `accountId` ← `AccountId`, `resourceType` ← `ResourceType`, `resourceArn` ← `ResourceArn`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetNetworkResourcesResponse`
+- **Result**: `Task<ApiResult<GetNetworkResourcesResponse, GetNetworkResourcesError>> GetNetworkResourcesAsResult(GetNetworkResourcesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetNetworkResourcesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -368,6 +385,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetNetworkRoutes(GetNetworkRoutesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `GetNetworkRoutesResponse`
+- **Result**: `Task<ApiResult<GetNetworkRoutesResponse, GetNetworkRoutesError>> GetNetworkRoutesAsResult(GetNetworkRoutesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetNetworkRoutesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -390,6 +408,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `coreNetworkId` ← `CoreNetworkId`, `registeredGatewayArn` ← `RegisteredGatewayArn`, `awsRegion` ← `AwsRegion`, `accountId` ← `AccountId`, `resourceType` ← `ResourceType`, `resourceArn` ← `ResourceArn`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetNetworkTelemetryResponse`
+- **Result**: `Task<ApiResult<GetNetworkTelemetryResponse, GetNetworkTelemetryError>> GetNetworkTelemetryAsResult(GetNetworkTelemetryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetNetworkTelemetryError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -410,6 +429,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetRouteAnalysis(GetRouteAnalysisRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `RouteAnalysisId`
 - **Returns**: `GetRouteAnalysisResponse`
+- **Result**: `Task<ApiResult<GetRouteAnalysisResponse, GetRouteAnalysisError>> GetRouteAnalysisAsResult(GetRouteAnalysisRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetRouteAnalysisError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -430,6 +450,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetSiteToSiteVpnAttachment(GetSiteToSiteVpnAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `GetSiteToSiteVpnAttachmentResponse`
+- **Result**: `Task<ApiResult<GetSiteToSiteVpnAttachmentResponse, GetSiteToSiteVpnAttachmentError>> GetSiteToSiteVpnAttachmentAsResult(GetSiteToSiteVpnAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetSiteToSiteVpnAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -450,6 +471,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetTransitGatewayPeering(GetTransitGatewayPeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `PeeringId`
 - **Returns**: `GetTransitGatewayPeeringResponse`
+- **Result**: `Task<ApiResult<GetTransitGatewayPeeringResponse, GetTransitGatewayPeeringError>> GetTransitGatewayPeeringAsResult(GetTransitGatewayPeeringRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetTransitGatewayPeeringError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -470,6 +492,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `GetTransitGatewayRouteTableAttachment(GetTransitGatewayRouteTableAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `GetTransitGatewayRouteTableAttachmentResponse`
+- **Result**: `Task<ApiResult<GetTransitGatewayRouteTableAttachmentResponse, GetTransitGatewayRouteTableAttachmentError>> GetTransitGatewayRouteTableAttachmentAsResult(GetTransitGatewayRouteTableAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetTransitGatewayRouteTableAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -489,6 +512,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `ListAttachmentNatConfigurations(ListAttachmentNatConfigurationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ListAttachmentNatConfigurationsResponse`
+- **Result**: `Task<ApiResult<ListAttachmentNatConfigurationsResponse, ListAttachmentNatConfigurationsError>> ListAttachmentNatConfigurationsAsResult(ListAttachmentNatConfigurationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAttachmentNatConfigurationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -511,6 +535,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`
 - **Query params (wire ← C#)**: `attachmentId` ← `AttachmentId`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListAttachmentRoutingPolicyAssociationsResponse`
+- **Result**: `Task<ApiResult<ListAttachmentRoutingPolicyAssociationsResponse, ListAttachmentRoutingPolicyAssociationsError>> ListAttachmentRoutingPolicyAssociationsAsResult(ListAttachmentRoutingPolicyAssociationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAttachmentRoutingPolicyAssociationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -531,6 +556,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `ListAttachments(ListAttachmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `coreNetworkId` ← `CoreNetworkId`, `attachmentType` ← `AttachmentType`, `edgeLocation` ← `EdgeLocation`, `state` ← `State`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListAttachmentsResponse`
+- **Result**: `Task<ApiResult<ListAttachmentsResponse, ListAttachmentsError>> ListAttachmentsAsResult(ListAttachmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListAttachmentsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -553,6 +579,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListCoreNetworkPolicyVersionsResponse`
+- **Result**: `Task<ApiResult<ListCoreNetworkPolicyVersionsResponse, ListCoreNetworkPolicyVersionsError>> ListCoreNetworkPolicyVersionsAsResult(ListCoreNetworkPolicyVersionsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCoreNetworkPolicyVersionsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -574,6 +601,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`
 - **Query params (wire ← C#)**: `prefixListArn` ← `PrefixListArn`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListCoreNetworkPrefixListAssociationsResponse`
+- **Result**: `Task<ApiResult<ListCoreNetworkPrefixListAssociationsResponse, ListCoreNetworkPrefixListAssociationsError>> ListCoreNetworkPrefixListAssociationsAsResult(ListCoreNetworkPrefixListAssociationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCoreNetworkPrefixListAssociationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -595,6 +623,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
   - required: `CoreNetworkId`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListCoreNetworkRoutingInformationResponse`
+- **Result**: `Task<ApiResult<ListCoreNetworkRoutingInformationResponse, ListCoreNetworkRoutingInformationError>> ListCoreNetworkRoutingInformationAsResult(ListCoreNetworkRoutingInformationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListCoreNetworkRoutingInformationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -616,6 +645,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `ListOrganizationServiceAccessStatus(ListOrganizationServiceAccessStatusRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListOrganizationServiceAccessStatusResponse`
+- **Result**: `Task<ApiResult<ListOrganizationServiceAccessStatusResponse, RawError>> ListOrganizationServiceAccessStatusAsResult(ListOrganizationServiceAccessStatusRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
@@ -629,6 +659,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `ListPeerings(ListPeeringsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Query params (wire ← C#)**: `coreNetworkId` ← `CoreNetworkId`, `peeringType` ← `PeeringType`, `edgeLocation` ← `EdgeLocation`, `state` ← `State`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `ListPeeringsResponse`
+- **Result**: `Task<ApiResult<ListPeeringsResponse, ListPeeringsError>> ListPeeringsAsResult(ListPeeringsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<ListPeeringsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -649,6 +680,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `PutAttachmentRoutingPolicyLabel(PutAttachmentRoutingPolicyLabelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `PutAttachmentRoutingPolicyLabelResponse`
+- **Result**: `Task<ApiResult<PutAttachmentRoutingPolicyLabelResponse, PutAttachmentRoutingPolicyLabelError>> PutAttachmentRoutingPolicyLabelAsResult(PutAttachmentRoutingPolicyLabelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PutAttachmentRoutingPolicyLabelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -672,6 +704,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `PutCoreNetworkPolicy(PutCoreNetworkPolicyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`
 - **Returns**: `PutCoreNetworkPolicyResponse`
+- **Result**: `Task<ApiResult<PutCoreNetworkPolicyResponse, PutCoreNetworkPolicyError>> PutCoreNetworkPolicyAsResult(PutCoreNetworkPolicyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<PutCoreNetworkPolicyError>` — **Case A (typed)**
 - **Error accessors**: `TryGetCoreNetworkPolicyException([NotNullWhen(true)] out CoreNetworkPolicyException? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -694,6 +727,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `RejectAttachment(RejectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `RejectAttachmentResponse`
+- **Result**: `Task<ApiResult<RejectAttachmentResponse, RejectAttachmentError>> RejectAttachmentAsResult(RejectAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RejectAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -715,6 +749,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `RemoveAttachmentRoutingPolicyLabel(RemoveAttachmentRoutingPolicyLabelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`, `AttachmentId`
 - **Returns**: `RemoveAttachmentRoutingPolicyLabelResponse`
+- **Result**: `Task<ApiResult<RemoveAttachmentRoutingPolicyLabelResponse, RemoveAttachmentRoutingPolicyLabelError>> RemoveAttachmentRoutingPolicyLabelAsResult(RemoveAttachmentRoutingPolicyLabelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RemoveAttachmentRoutingPolicyLabelError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -737,6 +772,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `RestoreCoreNetworkPolicyVersion(RestoreCoreNetworkPolicyVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `CoreNetworkId`, `PolicyVersionId`
 - **Returns**: `RestoreCoreNetworkPolicyVersionResponse`
+- **Result**: `Task<ApiResult<RestoreCoreNetworkPolicyVersionResponse, RestoreCoreNetworkPolicyVersionError>> RestoreCoreNetworkPolicyVersionAsResult(RestoreCoreNetworkPolicyVersionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<RestoreCoreNetworkPolicyVersionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -757,6 +793,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Auth**: `options.Sigv4`
 - **Signature**: `StartOrganizationServiceAccessUpdate(StartOrganizationServiceAccessUpdateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `StartOrganizationServiceAccessUpdateResponse`
+- **Result**: `Task<ApiResult<StartOrganizationServiceAccessUpdateResponse, StartOrganizationServiceAccessUpdateError>> StartOrganizationServiceAccessUpdateAsResult(StartOrganizationServiceAccessUpdateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartOrganizationServiceAccessUpdateError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -779,6 +816,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `StartRouteAnalysis(StartRouteAnalysisRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `StartRouteAnalysisResponse`
+- **Result**: `Task<ApiResult<StartRouteAnalysisResponse, StartRouteAnalysisError>> StartRouteAnalysisAsResult(StartRouteAnalysisRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<StartRouteAnalysisError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -801,6 +839,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `UpdateAttachmentNatConfiguration(UpdateAttachmentNatConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `UpdateAttachmentNatConfigurationResponse`
+- **Result**: `Task<ApiResult<UpdateAttachmentNatConfigurationResponse, UpdateAttachmentNatConfigurationError>> UpdateAttachmentNatConfigurationAsResult(UpdateAttachmentNatConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateAttachmentNatConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -824,6 +863,7 @@ Accessor: `client.Operations` · Source: `src/AmazonCloudWan/Api/Operations.cs` 
 - **Signature**: `UpdateNetworkResourceMetadata(UpdateNetworkResourceMetadataRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `ResourceArn`
 - **Returns**: `UpdateNetworkResourceMetadataResponse`
+- **Result**: `Task<ApiResult<UpdateNetworkResourceMetadataResponse, UpdateNetworkResourceMetadataError>> UpdateNetworkResourceMetadataAsResult(UpdateNetworkResourceMetadataRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateNetworkResourceMetadataError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -11,6 +11,7 @@ Accessor: `client.DirectConnectGatewayAttachments` · Source: `src/AmazonCloudWa
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateDirectConnectGatewayAttachment(CreateDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateDirectConnectGatewayAttachmentResponse`
+- **Result**: `Task<ApiResult<CreateDirectConnectGatewayAttachmentResponse, CreateDirectConnectGatewayAttachmentError>> CreateDirectConnectGatewayAttachmentAsResult(CreateDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateDirectConnectGatewayAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.DirectConnectGatewayAttachments` · Source: `src/AmazonCloudWa
 - **Signature**: `GetDirectConnectGatewayAttachment(GetDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `GetDirectConnectGatewayAttachmentResponse`
+- **Result**: `Task<ApiResult<GetDirectConnectGatewayAttachmentResponse, GetDirectConnectGatewayAttachmentError>> GetDirectConnectGatewayAttachmentAsResult(GetDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetDirectConnectGatewayAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -53,6 +55,7 @@ Accessor: `client.DirectConnectGatewayAttachments` · Source: `src/AmazonCloudWa
 - **Signature**: `UpdateDirectConnectGatewayAttachment(UpdateDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `UpdateDirectConnectGatewayAttachmentResponse`
+- **Result**: `Task<ApiResult<UpdateDirectConnectGatewayAttachmentResponse, UpdateDirectConnectGatewayAttachmentError>> UpdateDirectConnectGatewayAttachmentAsResult(UpdateDirectConnectGatewayAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateDirectConnectGatewayAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

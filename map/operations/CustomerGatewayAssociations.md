@@ -12,6 +12,7 @@ Accessor: `client.CustomerGatewayAssociations` · Source: `src/AmazonCloudWan/Ap
 - **Signature**: `AssociateCustomerGateway(AssociateCustomerGatewayRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`
 - **Returns**: `AssociateCustomerGatewayResponse`
+- **Result**: `Task<ApiResult<AssociateCustomerGatewayResponse, AssociateCustomerGatewayError>> AssociateCustomerGatewayAsResult(AssociateCustomerGatewayRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<AssociateCustomerGatewayError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetServiceQuotaExceededException([NotNullWhen(true)] out ServiceQuotaExceededException? value)` [402] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -35,6 +36,7 @@ Accessor: `client.CustomerGatewayAssociations` · Source: `src/AmazonCloudWan/Ap
 - **Signature**: `DisassociateCustomerGateway(DisassociateCustomerGatewayRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `GlobalNetworkId`, `CustomerGatewayArn`
 - **Returns**: `DisassociateCustomerGatewayResponse`
+- **Result**: `Task<ApiResult<DisassociateCustomerGatewayResponse, DisassociateCustomerGatewayError>> DisassociateCustomerGatewayAsResult(DisassociateCustomerGatewayRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<DisassociateCustomerGatewayError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -57,6 +59,7 @@ Accessor: `client.CustomerGatewayAssociations` · Source: `src/AmazonCloudWan/Ap
   - required: `GlobalNetworkId`
 - **Query params (wire ← C#)**: `customerGatewayArns` ← `CustomerGatewayArns`, `maxResults` ← `MaxResults`, `nextToken` ← `NextToken`
 - **Returns**: `GetCustomerGatewayAssociationsResponse`
+- **Result**: `Task<ApiResult<GetCustomerGatewayAssociationsResponse, GetCustomerGatewayAssociationsError>> GetCustomerGatewayAssociationsAsResult(GetCustomerGatewayAssociationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetCustomerGatewayAssociationsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

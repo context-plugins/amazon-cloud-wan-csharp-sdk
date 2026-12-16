@@ -54,6 +54,32 @@ public sealed class ConnectPeerAssociations
             cancellationToken);
 
     /// <summary>
+    /// Associate Connect Peer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="AssociateConnectPeerResponse"/> of <see cref="AssociateConnectPeerError"/> instance.</returns>
+    /// <remarks>
+    /// Associates a core network Connect peer with a device and optionally, with a link. If you specify a link, it must be associated with the specified device. You can only associate core network Connect peers that have been created on a core network Connect attachment on a core network.
+    /// </remarks>
+    public Task<ApiResult<AssociateConnectPeerResponse, AssociateConnectPeerError>> AssociateConnectPeerAsResult(AssociateConnectPeerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/global-networks/{GlobalNetworkId}/connect-peer-associations"),
+            [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<AssociateConnectPeerResponse>(),
+            AssociateConnectPeerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Disassociate Connect Peer
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -84,6 +110,35 @@ public sealed class ConnectPeerAssociations
             cancellationToken);
 
     /// <summary>
+    /// Disassociate Connect Peer
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DisassociateConnectPeerResponse"/> of <see cref="DisassociateConnectPeerError"/> instance.</returns>
+    /// <remarks>
+    /// Disassociates a core network Connect peer from a device and a link.
+    /// </remarks>
+    public Task<ApiResult<DisassociateConnectPeerResponse, DisassociateConnectPeerError>> DisassociateConnectPeerAsResult(DisassociateConnectPeerRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/global-networks/{GlobalNetworkId}/connect-peer-associations/{ConnectPeerId}"),
+            [
+                new TemplateParam("GlobalNetworkId", request.GlobalNetworkId),
+                new TemplateParam("ConnectPeerId", request.ConnectPeerId),
+            ],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<DisassociateConnectPeerResponse>(),
+            DisassociateConnectPeerError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Get Connect Peer Associations
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -98,6 +153,36 @@ public sealed class ConnectPeerAssociations
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/global-networks/{GlobalNetworkId}/connect-peer-associations"),
+            [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
+            [
+                new Param("connectPeerIds", request.ConnectPeerIds),
+                new Param("maxResults", request.MaxResults),
+                new Param("nextToken", request.NextToken),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetConnectPeerAssociationsResponse>(),
+            GetConnectPeerAssociationsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Get Connect Peer Associations
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetConnectPeerAssociationsResponse"/> of <see cref="GetConnectPeerAssociationsError"/> instance.</returns>
+    /// <remarks>
+    /// Returns information about a core network Connect peer associations.
+    /// </remarks>
+    public Task<ApiResult<GetConnectPeerAssociationsResponse, GetConnectPeerAssociationsError>> GetConnectPeerAssociationsAsResult(GetConnectPeerAssociationsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/global-networks/{GlobalNetworkId}/connect-peer-associations"),
             [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
             [

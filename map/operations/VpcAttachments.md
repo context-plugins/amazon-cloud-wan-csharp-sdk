@@ -11,6 +11,7 @@ Accessor: `client.VpcAttachments` · Source: `src/AmazonCloudWan/Api/VpcAttachme
 - **Auth**: `options.Sigv4`
 - **Signature**: `CreateVpcAttachment(CreateVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `CreateVpcAttachmentResponse`
+- **Result**: `Task<ApiResult<CreateVpcAttachmentResponse, CreateVpcAttachmentError>> CreateVpcAttachmentAsResult(CreateVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<CreateVpcAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -33,6 +34,7 @@ Accessor: `client.VpcAttachments` · Source: `src/AmazonCloudWan/Api/VpcAttachme
 - **Signature**: `GetVpcAttachment(GetVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `GetVpcAttachmentResponse`
+- **Result**: `Task<ApiResult<GetVpcAttachmentResponse, GetVpcAttachmentError>> GetVpcAttachmentAsResult(GetVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<GetVpcAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 
@@ -53,6 +55,7 @@ Accessor: `client.VpcAttachments` · Source: `src/AmazonCloudWan/Api/VpcAttachme
 - **Signature**: `UpdateVpcAttachment(UpdateVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
   - required: `AttachmentId`
 - **Returns**: `UpdateVpcAttachmentResponse`
+- **Result**: `Task<ApiResult<UpdateVpcAttachmentResponse, UpdateVpcAttachmentError>> UpdateVpcAttachmentAsResult(UpdateVpcAttachmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Error**: `ApiException<UpdateVpcAttachmentError>` — **Case A (typed)**
 - **Error accessors**: `TryGetValidationExceptionModel([NotNullWhen(true)] out ValidationExceptionModel? value)` [400] · `TryGetAccessDeniedException([NotNullWhen(true)] out AccessDeniedException? value)` [403] · `TryGetResourceNotFoundException([NotNullWhen(true)] out ResourceNotFoundException? value)` [404] · `TryGetConflictException([NotNullWhen(true)] out ConflictException? value)` [409] · `TryGetThrottlingException([NotNullWhen(true)] out ThrottlingException? value)` [429] · `TryGetInternalServerException([NotNullWhen(true)] out InternalServerException? value)` [500] · `TryGetRawError([NotNullWhen(true)] out RawError? error)` [fallback]
 

@@ -57,6 +57,35 @@ public sealed class TransitGatewayRegistrations
             cancellationToken);
 
     /// <summary>
+    /// Deregister Transit Gateway
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="DeregisterTransitGatewayResponse"/> of <see cref="DeregisterTransitGatewayError"/> instance.</returns>
+    /// <remarks>
+    /// Deregisters a transit gateway from your global network. This action does not delete your transit gateway, or modify any of its attachments. This action removes any customer gateway associations.
+    /// </remarks>
+    public Task<ApiResult<DeregisterTransitGatewayResponse, DeregisterTransitGatewayError>> DeregisterTransitGatewayAsResult(DeregisterTransitGatewayRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/global-networks/{GlobalNetworkId}/transit-gateway-registrations/{TransitGatewayArn}"),
+            [
+                new TemplateParam("GlobalNetworkId", request.GlobalNetworkId),
+                new TemplateParam("TransitGatewayArn", request.TransitGatewayArn),
+            ],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Delete,
+            EmptyBody.Instance,
+            JsonResponse.Create<DeregisterTransitGatewayResponse>(),
+            DeregisterTransitGatewayError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Get Transit Gateway Registrations
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -88,6 +117,36 @@ public sealed class TransitGatewayRegistrations
             cancellationToken);
 
     /// <summary>
+    /// Get Transit Gateway Registrations
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="GetTransitGatewayRegistrationsResponse"/> of <see cref="GetTransitGatewayRegistrationsError"/> instance.</returns>
+    /// <remarks>
+    /// Gets information about the transit gateway registrations in a specified global network.
+    /// </remarks>
+    public Task<ApiResult<GetTransitGatewayRegistrationsResponse, GetTransitGatewayRegistrationsError>> GetTransitGatewayRegistrationsAsResult(GetTransitGatewayRegistrationsRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
+            _server.Default("/global-networks/{GlobalNetworkId}/transit-gateway-registrations"),
+            [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
+            [
+                new Param("transitGatewayArns", request.TransitGatewayArns),
+                new Param("maxResults", request.MaxResults),
+                new Param("nextToken", request.NextToken),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<GetTransitGatewayRegistrationsResponse>(),
+            GetTransitGatewayRegistrationsError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
     /// Register Transit Gateway
     /// </summary>
     /// <param name="request">The operation's inputs</param>
@@ -102,6 +161,32 @@ public sealed class TransitGatewayRegistrations
         RequestOptions? requestOptions = null,
         CancellationToken cancellationToken = default) =>
         _rawClient.Execute(
+            _server.Default("/global-networks/{GlobalNetworkId}/transit-gateway-registrations"),
+            [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
+            [],
+            [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
+            HttpMethod.Post,
+            JsonRequest.Create(request.Body),
+            JsonResponse.Create<RegisterTransitGatewayResponse>(),
+            RegisterTransitGatewayError.Response,
+            _auth.Sigv4,
+            requestOptions,
+            cancellationToken);
+
+    /// <summary>
+    /// Register Transit Gateway
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options that change the timeout, the number of retries, the headers, the log level or the hooks for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ApiResult{T1, T2}"/> of <see cref="RegisterTransitGatewayResponse"/> of <see cref="RegisterTransitGatewayError"/> instance.</returns>
+    /// <remarks>
+    /// Registers a transit gateway in your global network. Not all Regions support transit gateways for global networks. For a list of the supported Regions, see Region Availability in the Amazon Web Services Transit Gateways for Global Networks User Guide. The transit gateway can be in any of the supported Amazon Web Services Regions, but it must be owned by the same Amazon Web Services account that owns the global network. You cannot register a transit gateway in more than one global network.
+    /// </remarks>
+    public Task<ApiResult<RegisterTransitGatewayResponse, RegisterTransitGatewayError>> RegisterTransitGatewayAsResult(RegisterTransitGatewayRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.ExecuteResult(
             _server.Default("/global-networks/{GlobalNetworkId}/transit-gateway-registrations"),
             [new TemplateParam("GlobalNetworkId", request.GlobalNetworkId)],
             [],
